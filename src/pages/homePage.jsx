@@ -8,6 +8,7 @@ import Faqs from "../components/faqs";
 import Amount from "../components/pricing";
 import Review from "../components/review";
 import Footer from "../components/footer";
+// import Carousel from "../components/carousel";
 
 function HomePage() {
   return (
@@ -22,6 +23,7 @@ function HomePage() {
       <Amount/>
       <Review/>
       <Footer/>
+      {/* <carousel/> */}
     </div>
   );
 }
